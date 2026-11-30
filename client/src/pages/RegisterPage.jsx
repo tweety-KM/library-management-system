@@ -50,6 +50,7 @@ export default function RegisterPage() {
           placeholder="Name"
           value={formData.name}
           onChange={handleChange}
+          minLength={2}
           required
         />
         <input
@@ -65,9 +66,10 @@ export default function RegisterPage() {
           className="w-full rounded border px-3 py-2"
           name="password"
           type="password"
-          placeholder="Password"
+          placeholder="Password (min 8 characters)"
           value={formData.password}
           onChange={handleChange}
+          minLength={8}
           required
         />
         {error && <p className="text-red-600">{error}</p>}
